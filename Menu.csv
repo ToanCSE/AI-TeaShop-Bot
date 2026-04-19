@@ -1,0 +1,28 @@
+category;item_id;name;description;price_m;price_l;available
+Trà S?a;TS01;Trà S?a Trân Châu ?en;Trà s?a th?m béo v?i trân châu ?en dai ngon;35000;45000;TRUE
+Trà S?a;TS02;Trà S?a Trân Châu Tr?ng;Trà s?a m?n v?i trân châu tr?ng th?m;35000;45000;TRUE
+Trà S?a;TS03;Trà S?a Truy?n Th?ng;Trà s?a nguyên ch?t không topping;30000;40000;TRUE
+Trà S?a;TS04;Trà S?a Khoai Môn;Trà s?a v? khoai môn h?p d?n;38000;48000;TRUE
+Trà S?a;TS05;Trà S?a B?c Hà;Trà s?a th?m mát b?c hà t??i;35000;45000;TRUE
+Trà Trái Cây;TTG01;Trà Dâu Tây;Trà t??i v?i v? dâu tây ng?t ngào;32000;42000;TRUE
+Trà Trái Cây;TTG02;Trà Mâm Xôi;Trà mâm xôi t??i mát gi?i khát;32000;42000;TRUE
+Trà Trái Cây;TTG03;Trà Chanh Leo;Trà chanh leo chua nh? s?ng khoái;30000;40000;TRUE
+Trà Trái Cây;TTG04;Trà V?i Thi?u;Trà v?i thi?u ng?t h??ng l?;33000;43000;TRUE
+Trà Trái Cây;TTG05;Trà Xoài;Trà xoài t??i th?m v? nhi?t ??i;32000;42000;TRUE
+Cà Phê;CF01;Cà Phê ?en;Cà phê ?en ??m ?à truy?n th?ng;25000;30000;TRUE
+Cà Phê;CF02;Cà Phê S?a;Cà phê s?a béo ng?y h?nh phúc;28000;33000;TRUE
+Cà Phê;CF03;Cà Phê Caramel;Cà phê v?i ít caramel m??t mà;30000;35000;TRUE
+Cà Phê;CF04;Cà Phê Mocha;Cà phê v?i chocolate ng?t d?u;32000;37000;TRUE
+Cà Phê;CF05;Cà Phê Macchiato;Cà phê espresso v?i ít s?a;27000;32000;TRUE
+?á Xay;DX01;?á Xay Dâu Tây;?á xay m?n v? dâu tây t??i mát;35000;45000;TRUE
+?á Xay;DX02;?á Xay D?a;?á xay v? d?a ng?t d? ch?u;35000;45000;TRUE
+?á Xay;DX03;?á Xay Matcha;?á xay matcha t??i gi?i khát;38000;48000;TRUE
+?á Xay;DX04;?á Xay Sôcôla;?á xay sôcôla ng?t th?m;36000;46000;TRUE
+Topping;TOP01;Trân Châu ?en;Trân châu ?en dai ngon;5000;5000;TRUE
+Topping;TOP02;Trân Châu Tr?ng;Trân châu tr?ng m?m d?o;5000;5000;TRUE
+Topping;TOP03;Th?ch Cà Chua;Th?ch cà chua m?ng n??c;4000;4000;TRUE
+Topping;TOP04;Th?ch Xanh;Th?ch xanh mát l?nh t??i;4000;4000;TRUE
+Topping;TOP05;N??c C?t D?a;N??c c?t d?a béo ng?y;6000;6000;TRUE
+Topping;TOP06;Kem T??i;Kem t??i m?n ng?t d?u;8000;8000;TRUE
+Topping;TOP07;Gelée Khoai Môn;Gelée khoai môn v? ??c ?áo;5000;5000;TRUE
+Topping;TOP08;B?t Trà Xanh;B?t trà xanh th?m ng?y;3000;3000;TRUE
